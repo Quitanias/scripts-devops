@@ -1,5 +1,6 @@
 import boto3
 
+
 def cleanup_ecr_images(repository_name, keep_count=5, region='us-east-2'):
     """Deletes old ECR images, keeping only the most recent ones."""
     ecr = boto3.client('ecr', region_name=region)

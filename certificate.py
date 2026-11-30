@@ -1,6 +1,7 @@
-import ssl
-import socket
 import datetime
+import socket
+import ssl
+
 
 def check_ssl_expiry(hostname, port=443):
     """Checks the SSL certificate expiration date for a given domain."""

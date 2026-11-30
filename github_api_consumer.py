@@ -1,5 +1,6 @@
-import requests
 import sys
+
+import requests
 
 url = "https://api.github.com/users/hashicorp/repos"
 

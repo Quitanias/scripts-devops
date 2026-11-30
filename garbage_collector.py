@@ -1,5 +1,6 @@
 import boto3
 
+
 def find_unattached_volumes(region='us-east-2'):
     """Finds EBS volumes with 'available' status (not attached to any instance)."""
     ec2 = boto3.client('ec2', region_name=region)
